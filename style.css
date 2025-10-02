@@ -1,0 +1,143 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'poppins' , sans-serif;
+}
+.container{
+    width: 100%;
+    min-height: 100vh;
+    background: linear-gradient(135deg, #153677, #4e085f);
+    padding: 10px;
+}
+.to-do-app{
+    width: 100%;
+    max-width: 540px;
+    background: #fff;
+    margin: 100px auto 20px;
+    padding:  40px 30px 70px;
+    border-radius: 10px;
+}
+.to-do-app h2{
+    color: #002765;
+    display: flex;
+    align-items: center;
+    padding-bottom: 0.8rem;
+    
+
+}
+h2 img{
+    height: 30px;
+    margin-left: 10px;
+}
+.row{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    
+    background: #edeef0;
+    border-radius: 50px;
+}
+input{
+    background: transparent;
+    border: none;
+    outline: none;
+    flex: 1;
+    padding: 15px ;
+    border-radius: 50px  ;
+    font-size: large;
+}
+.btn{
+    padding: 10px 30px;
+    border: none;
+    border-radius: 50px;
+    font-size: 1.2rem;
+    font-weight: 600;
+    background: #ff5945;
+    color: #fff;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+.btn:hover{
+    background: #e60000;
+    transform: scale(1.05);
+    
+}
+hr{
+    height: 3px;
+    background: #ff5945;
+    border: none;
+    outline: none;
+    margin: 0.8rem;
+}
+.list-container{
+  
+    list-style: none;
+    margin-top: 20px;
+
+}
+ul li{
+    overflow: hidden;
+   
+    background: #edeef0;
+    margin-top: 1rem;
+    border-radius: 50px;
+    padding:12px 50px 12px 50px ;
+    font-size: 17px;
+    user-select: none;
+    cursor: pointer;
+    position: relative;
+    white-space: nowrap; 
+    text-overflow: ellipsis; 
+    
+}
+ul li::before{
+    content: '';
+    position: absolute;
+    height: 20px;
+    width: 20px;
+    border-radius: 50%;
+    background-image: url(images/unchecked.png);
+    background-size: cover;
+    background-position: center;
+    top: 12px;
+    left: 8px;
+    background-color:white;
+   
+
+
+}
+ul li.checked{
+    color: #555;
+    text-decoration: line-through;
+}
+ul li.checked::before{
+    background-image: url(images/checked.png);
+    
+}
+ul li span{
+    
+    position: absolute;
+    right: 0px;
+    top: 2px;
+    width: 40px;
+    height: 40px;
+    font-size: 22px;
+    color: red;
+    /* color: #555; */
+    line-height: 40px;
+    text-align: center;
+    border-radius: 50px;
+    align-items: center;
+    font-weight: 400;
+   
+}
+ul li span:hover{
+    background-color: white;
+    color: black;
+   /* background: #edeef0; */
+
+}
+.info{
+   border-radius: 50px;
+}
